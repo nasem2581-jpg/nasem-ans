@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>موقع الأصوات المهني</title>
+    <meta name="description" content="موقع احترافي لتشغيل الأصوات">
+    <link rel="stylesheet" href="styel.css">
+</head>
+<body>
+    <header>
+        <h1>موقع الأصوات المهني</h1>
+        <p>اضغط على الأزرار أو استخدم المفاتيح W, E, R لتشغيل الأصوات</p>
+    </header>
+
+    <main>
+        <div class="sound-board">
+            <div class="sound-button" data-key="w" data-sound="sounds/1.wav">
+                <span>W</span>
+                <div class="label">صوت 1</div>
+            </div>
+            <div class="sound-button" data-key="e" data-sound="sounds/2.wav">
+                <span>E</span>
+                <div class="label">صوت 2</div>
+            </div>
+            <div class="sound-button" data-key="r" data-sound="sounds/3.wav">
+                <span>R</span>
+                <div class="label">صوت 3</div>
+            </div>
+        </div>
+    </main>
+
+    <script type="module" src="index.js"></script>
+</body>
+</html>
